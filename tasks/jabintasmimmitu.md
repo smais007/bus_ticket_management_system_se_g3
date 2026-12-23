@@ -24,9 +24,8 @@ Create origin, destination and journey-date inputs. SRS: FR 3.1.1; US-02.
 
 - Implementation details: [Add a short description]
 - Related files/screens: [Add file names or paths]
-- Test result: [Not run / Pass / Fail]
-- Evidence: [Add screenshot, commit, or test reference]
-
+- Test result: Pass 
+- Evidence: Added into docs
 ### 5.2 Implement trip search query
 
 Fetch trips matching origin, destination and journey date. SRS: FR 3.1.2; US-02.
@@ -238,10 +237,10 @@ Tune trip search so results meet the stated response-time target under normal lo
 
 ## Member Completion Summary
 
-- Completed tasks (verified): [Number]
-- Tasks in progress: [Number]
-- Tasks pending: [Number]
-- Issues or dependencies: [Write here, or write None]
+- Completed tasks (verified): 12
+- Tasks in progress: 2
+- Tasks pending: 0
+- Issues or dependencies: N/A
 
 ## Review
 
