@@ -248,3 +248,4 @@ Check ticket and report printing on A4 paper and standard 80 mm thermal printers
 - Reviewed by: [Name]
 - Review date: [YYYY-MM-DD]
 - Review result: [Approved / Changes requested / Pending]
+ok done by raiyan
