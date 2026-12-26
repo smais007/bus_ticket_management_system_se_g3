@@ -1,4 +1,4 @@
-# BTMS – Section 5 Files
+# BTMS
 
 This folder contains one Section 5 task record for each of the five team members.
 
